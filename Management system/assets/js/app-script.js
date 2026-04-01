@@ -617,7 +617,7 @@ jQuery(document).ready(function ($) {
             if (!response.success) return;
             var data = response.data;
             var classColors = {
-                'Pre-9th': 'from-purple-500 to-purple-400',
+                'Pre 9th': 'from-purple-500 to-purple-400',
                 '9th':     'from-yellow-500 to-cd-secondary',
                 '10th':    'from-blue-500 to-blue-400',
                 '11th':    'from-green-500 to-green-400',

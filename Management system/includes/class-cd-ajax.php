@@ -524,7 +524,7 @@ class CD_Ajax {
         $suffix = rand( 1000, 9999 );
 
         $houses = array( 'Jinnah', 'Iqbal', 'Jauhar' );
-        $classes = array( 'Pre-9th', '9th', '10th', '11th', '12th' );
+        $classes = array( 'Pre 9th', '9th', '10th', '11th', '12th' );
 
         $dummy_cadets = array(
             array(
@@ -606,7 +606,7 @@ class CD_Ajax {
         $table_cadets = $wpdb->prefix . 'cd_cadets';
 
         // Class distribution — all 5 classes
-        $classes = array( 'Pre-9th', '9th', '10th', '11th', '12th' );
+        $classes = array( 'Pre 9th', '9th', '10th', '11th', '12th' );
         $class_data = array();
         $max_count = 1;
 
